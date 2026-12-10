@@ -42,3 +42,49 @@
 .wrap-pastel{--paper:#b9c8b4;background:#e9eee7}.wrap-clear{--paper:#f1d7c5;background:#f7e9e1}
 .wrap-selected-price{margin-top:12px;text-align:right;font-weight:700;font-size:14px}
 @media(max-width:480px){.wrap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.hero-art{background:linear-gradient(135deg,#3b2b2024,#3b2b2033),url("https://images.unsplash.com/photo-1656366631858-6d5ba6f5a58c?auto=format&fit=crop&w=1400&q=88") center/cover no-repeat}
+.hero-art .giant{display:none}
+@media(max-width:650px){.hero-art{opacity:1}}
+
+#content .hero~.info-grid .info-card{overflow:hidden;padding:0 20px 20px;font-size:0}
+#content .hero~.info-grid .info-card::before{content:"";display:block;height:150px;margin:0 -20px 16px;background-position:center;background-size:cover;background-repeat:no-repeat}
+#content .hero~.info-grid .info-card:nth-child(1)::before{background-image:url("https://images.unsplash.com/photo-1525865417526-821311a02258?auto=format&fit=crop&w=900&h=500&q=88")}
+#content .hero~.info-grid .info-card:nth-child(2)::before{background-image:url("https://images.unsplash.com/photo-1585842600071-bb687c0612b0?auto=format&fit=crop&w=900&h=500&q=88")}
+#content .hero~.info-grid .info-card:nth-child(3)::before{background-image:url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&h=500&q=88")}
+#content .hero~.info-grid .info-card b{font-size:14px;margin:0 0 7px}
+#content .hero~.info-grid .info-card p{font-size:13px;line-height:1.75;margin:0}
+
+#content[data-page="flowers"]{--page-header-image:url("https://images.unsplash.com/photo-1656366631858-6d5ba6f5a58c?auto=format&fit=crop&w=1400&q=88")}
+#content[data-page="plants"]{--page-header-image:url("https://plantworldlondon.com/wp-content/uploads/2022/01/Spathiphyllum-Sweet-Lauretta-peace-lily2-800x1033.jpg")}
+#content[data-page="care"]{--page-header-image:url("https://minimalistgardener.com.au/cdn/shop/files/pruning-shears-white-8713855.jpg?v=1774127815&width=900")}
+#content[data-page="builder"]{--page-header-image:url("https://images.unsplash.com/photo-1565382038284-b49350e28856?auto=format&fit=crop&w=1400&q=88")}
+#content[data-page="contacts"]{--page-header-image:url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1400&q=88")}
+#content[data-page="promotions"]{--page-header-image:url("https://images.unsplash.com/photo-1778216020981-006fc08363b2?auto=format&fit=crop&w=1400&q=88")}
+#content[data-page="certificates"]{--page-header-image:url("https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?auto=format&fit=crop&w=1400&q=88")}
+#content[data-page="favorites"]{--page-header-image:url("https://images.unsplash.com/photo-1585842600071-bb687c0612b0?auto=format&fit=crop&w=1400&q=88")}
+#content[data-page="reviews"]{--page-header-image:url("https://images.unsplash.com/photo-1760191283620-19d48249415b?auto=format&fit=crop&w=1400&q=88")}
+#content[data-page="support"]{--page-header-image:url("https://images.unsplash.com/photo-1657568929909-4097c4749e9c?auto=format&fit=crop&w=1400&q=88")}
+#content[data-page="payments"]{--page-header-image:url("https://images.unsplash.com/photo-1525865417526-821311a02258?auto=format&fit=crop&w=1400&q=88")}
+#content .page-head,#content .builder-intro,#content .text-page{position:relative;overflow:hidden;background-color:#f3eee5;background-image:linear-gradient(90deg,#f8f5eff5 0%,#f8f5efd9 48%,#f8f5ef45 100%),var(--page-header-image);background-position:center;background-size:cover}
+#content .page-head{min-height:180px;padding:24px 30px;align-items:center;border-radius:18px}
+#content .builder-intro{min-height:230px}
+#content .text-page{min-height:220px;padding:28px 32px;border-radius:18px}
+@media(max-width:650px){#content .page-head{min-height:160px;padding:22px;gap:14px}#content .builder-intro,#content .text-page{padding:22px}}
+.product-img img[alt="Роза"]{transform:scale(1.7);transform-origin:center top}
+.cart-row{display:grid;grid-template-columns:50px minmax(0,1fr) 104px;gap:10px;align-items:center}
+.cart-thumb{width:50px;height:62px;border-radius:8px;overflow:hidden;background:#eee6da;display:grid;place-items:center}
+.cart-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.cart-thumb-fallback{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:26px}
+.cart-info{min-width:0}
+.cart-info b{display:block;font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+.cart-info small{display:block;margin-top:4px;color:var(--muted);font-size:11px}
+.cart-row .quantity{width:104px;flex-shrink:0}
+@media(max-width:350px){.cart-row{grid-template-columns:44px minmax(0,1fr) 92px;gap:8px}.cart-thumb{width:44px;height:54px}.cart-row .quantity{width:92px}#drawer .quantity button{width:32px}}
+
+.builder-flower-row{grid-template-columns:56px minmax(0,1fr) 110px}
+.builder-flower-visual{position:relative;width:56px;height:68px;overflow:hidden;border-radius:10px;background:#eee6da}
+.builder-flower-image{display:block;width:100%;height:100%;object-fit:cover}
+.builder-flower-fallback{position:absolute;inset:0;place-items:center;background:linear-gradient(140deg,#fffcf8,#f5eee6);font-size:28px}
+.builder-flower-row label{min-width:0}
+@media(max-width:650px){.builder-flower-row{grid-template-columns:46px minmax(0,1fr) 84px;gap:10px}.builder-flower-visual{width:46px;height:58px}}
