@@ -141,6 +141,13 @@ button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-vis
 .primary:hover{background:#452a10;transform:translateY(-1px)}
 .secondary{border:1px solid #d4c4b7;background:#fff8f5;color:var(--accent)}
 .secondary:hover{background:#f0e6e1}
+#content[data-page="home"] .hero-actions button,
+#content[data-page="home"] .builder-promo .text-action,
+#content[data-page="home"] .home-offer .code,
+#content[data-page="home"] .home-catalog .section-head>button{display:inline-flex;align-items:center;justify-content:center;text-align:center}
+#content[data-page="home"] .builder-promo .text-action{min-height:44px;padding:10px 16px;border:1px solid var(--accent);border-radius:999px;text-decoration:none}
+#content[data-page="home"] .home-offer .code{min-height:42px;padding:9px 16px;border:1px dashed #7e9f8b}
+#content[data-page="home"] .home-catalog .section-head>button{min-height:42px;padding:8px 15px;border:1px solid #bca894;border-radius:999px;white-space:nowrap}
 .full{width:100%}
 .home-highlights{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin:24px 0 48px}
 .builder-promo,.home-offer,.benefit-card{border:1px solid #e6d9ce;border-radius:22px;background:#fcf2ec}
@@ -159,8 +166,12 @@ button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-vis
 .section-head h2{margin:6px 0 0;font-size:36px;font-weight:600;letter-spacing:-.4px}
 .section-head button{padding:8px 0;color:var(--accent);font-weight:700;text-decoration:none}
 .benefits-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:38px 0 0}
-.benefit-card{display:flex;align-items:flex-start;gap:14px;padding:20px}
-.benefit-card>span{width:38px;height:38px;display:grid;place-items:center;flex:0 0 38px;border-radius:50%;background:var(--green-soft);color:var(--green);font-size:20px}
+.benefit-card{display:flex;flex-direction:column;gap:0;overflow:hidden;padding:0}
+.benefit-card>span{width:100%;height:170px;display:block;flex:0 0 170px;border-radius:0;background-position:center;background-size:cover;color:transparent;font-size:0}
+.benefit-card:nth-child(1)>span{background-image:url("https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?auto=format&fit=crop&w=800&h=500&q=85")}
+.benefit-card:nth-child(2)>span{background-image:url("https://images.unsplash.com/photo-1585842600071-bb687c0612b0?auto=format&fit=crop&w=800&h=500&q=85")}
+.benefit-card:nth-child(3)>span{background-image:url("https://images.unsplash.com/photo-1656366631858-6d5ba6f5a58c?auto=format&fit=crop&w=800&h=500&q=85")}
+.benefit-card>div{padding:18px 20px 20px}
 .benefit-card h3{margin:0 0 5px;font-size:15px}
 .benefit-card p{margin:0;color:#66594f;font-size:13px;line-height:1.55}
 
