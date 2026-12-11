@@ -1,5 +1,90 @@
-<!doctype html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f1e9"><meta name="description" content="Свежие цветы и букеты в Алматы и Жаркенте. Соберите букет Bloom и оформите заказ онлайн."><title>Lux Flowers — цветы с заботой</title><link rel="stylesheet" href="style.css"></head><body>
-<div class="app"><aside class="sidebar"><a href="#" class="brand" data-page="home"><span class="brand-symbol">✳</span> bloom<span class="brand-dot">.</span></a><div class="city-box"><span class="tiny">ВАШ ГОРОД</span><select id="city"><option value="Алматы">Алматы</option><option value="Жаркент">Жаркент</option></select></div><div class="nav-title">КАТАЛОГ</div><nav><button class="nav active" data-page="home">⌂ <span>Главная</span></button><button class="nav" data-page="flowers">✿ <span>Цветы</span></button><button class="nav" data-page="plants">♧ <span>Домашние цветы</span></button><button class="nav" data-page="care">☼ <span>Уход за цветами</span></button><button class="nav" data-page="builder">✿ <span>Собрать букет</span></button><button class="nav" data-page="contacts">⌖ <span>Контакты</span></button><button class="nav" data-page="promotions">％ <span>Акции и скидки</span></button><button class="nav" data-page="certificates">✧ <span>Подарочные сертификаты</span></button><button class="nav" data-page="favorites">♡ <span>Избранное</span></button></nav><div class="side-rule"></div><nav><button class="nav" data-page="reviews">♡ <span>Отзывы</span></button><button class="nav" data-page="support">◌ <span>Поддержка</span></button></nav><div class="sidebar-bottom"><span>Цветы для важных моментов.</span><small>Алматы · Жаркент</small></div></aside>
-<main class="main"><header class="topbar"><div class="top-label">Цветочный магазин · <span id="currentCity">Алматы</span></div><label class="quick-search" aria-label="Поиск товаров"><span>⌕</span><input id="quickSearch" placeholder="Найти цветы или товары…" type="search"></label><div class="header-actions"><button id="cartBtn" class="cart-btn" aria-label="Открыть корзину"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 4h2l2.5 11h11l2-8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span id="cartAmount"></span></button><button id="profileBtn" class="profile-btn" title="Профиль"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 3.5-8 8-8s8 3 8 8"/></svg></button></div></header><section id="content"></section><footer><span>© 2026 bloom. Цветы с теплом.</span><span>Алматы · Жаркент</span><span class="footer-authors">Проект студентов · МБиП-26,1-р</span><button data-page="builder">Собрать букет</button><button data-page="payments">Способы оплаты</button><button data-page="support">Поддержка</button></footer></main></div>
-<div id="overlay" class="overlay" hidden></div><aside id="drawer" class="drawer" aria-label="Корзина" aria-modal="true" role="dialog"><div class="drawer-head"><div><small>ВАШ ЗАКАЗ</small><h2>Корзина</h2></div><button class="close" id="closeDrawer">×</button></div><div id="cartItems" class="cart-items"></div><div class="drawer-bottom"><div class="total-line"><span>Итого</span><strong id="drawerTotal">0 ₸</strong></div><p class="hint">Доставка рассчитывается отдельно. Заказ демонстрационный.</p><button id="checkoutBtn" class="primary full">Оформить заказ →</button></div></aside>
-<div id="modal" class="modal-wrap" hidden><div class="modal"><button id="closeModal" class="close modal-close">×</button><div id="modalContent"></div></div></div><script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f5">
+  <meta name="description" content="Свежие цветы и букеты в Алматы и Жаркенте. Соберите букет Bloom и оформите заказ онлайн.">
+  <title>Bloom — цветы с заботой</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=PT+Mono:wght@400;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand-group">
+          <a href="#" class="brand" data-page="home"><span class="brand-symbol">✳</span> bloom<span class="brand-dot">.</span></a>
+          <label class="city-box" for="city"><span class="city-icon" aria-hidden="true">⌖</span><span class="sr-only">Выберите город доставки</span><select id="city"><option value="Алматы">Алматы</option><option value="Жаркент">Жаркент</option></select></label>
+          <span id="currentCity" class="sr-only">Алматы</span>
+        </div>
+        <nav class="site-nav" aria-label="Основная навигация">
+          <button type="button" class="nav active" data-page="home">Главная</button>
+          <button type="button" class="nav" data-page="flowers">Цветы</button>
+          <button type="button" class="nav" data-page="plants">Домашние</button>
+          <button type="button" class="nav" data-page="care">Уход</button>
+          <button type="button" class="nav" data-page="builder">Собрать букет</button>
+          <button type="button" class="nav" data-page="promotions">Акции</button>
+          <button type="button" class="nav" data-page="contacts">Контакты</button>
+        </nav>
+        <div class="header-actions">
+          <button type="button" class="icon-button nav" data-page="favorites" aria-label="Избранное">♡</button>
+          <button type="button" id="profileBtn" class="icon-button" aria-label="Личный кабинет">♙</button>
+          <button type="button" id="cartBtn" class="cart-btn" aria-label="Открыть корзину">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 4h2l2.5 11h11l2-8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+            <span id="cartAmount"></span>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-search">
+        <label class="quick-search" aria-label="Поиск товаров"><span aria-hidden="true">⌕</span><input id="quickSearch" placeholder="Найти цветы или товары…" type="search"></label>
+      </div>
+    </header>
+
+    <nav class="mobile-nav" aria-label="Навигация на мобильном устройстве">
+      <button type="button" class="nav active" data-page="home"><span aria-hidden="true">⌂</span>Главная</button>
+      <button type="button" class="nav" data-page="flowers"><span aria-hidden="true">✿</span>Цветы</button>
+      <button type="button" class="nav" data-page="builder"><span aria-hidden="true">✳</span>Букет</button>
+      <button type="button" class="nav" data-page="favorites"><span aria-hidden="true">♡</span>Избранное</button>
+      <button type="button" class="nav" data-page="contacts"><span aria-hidden="true">⌖</span>Контакты</button>
+    </nav>
+
+    <main id="content" class="content-area" data-page="home"></main>
+
+    <footer class="site-footer">
+      <a href="#" class="footer-brand" data-page="home">✳ bloom<span>.</span></a>
+      <span>© 2026 Цветы с теплом · Алматы и Жаркент</span>
+      <div class="footer-links">
+        <button type="button" data-page="certificates">Сертификаты</button>
+        <button type="button" data-page="reviews">Отзывы</button>
+        <button type="button" data-page="payments">Оплата</button>
+        <button type="button" data-page="support">Поддержка</button>
+      </div>
+    </footer>
+  </div>
+
+  <div id="overlay" class="overlay" hidden></div>
+  <aside id="drawer" class="drawer" aria-label="Корзина" aria-modal="true" role="dialog">
+    <div class="drawer-head">
+      <div><small>ВАШ ЗАКАЗ</small><h2>Корзина</h2></div>
+      <button type="button" class="close" id="closeDrawer" aria-label="Закрыть корзину">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="drawer-bottom">
+      <div class="total-line"><span>Итого</span><strong id="drawerTotal">0 ₸</strong></div>
+      <p class="hint">Доставка рассчитывается отдельно. Заказ демонстрационный.</p>
+      <button type="button" id="checkoutBtn" class="primary full">Оформить заказ →</button>
+    </div>
+  </aside>
+
+  <div id="modal" class="modal-wrap" hidden>
+    <div class="modal">
+      <button type="button" id="closeModal" class="close modal-close" aria-label="Закрыть окно">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
