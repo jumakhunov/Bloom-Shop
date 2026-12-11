@@ -57,7 +57,7 @@
 
 #content[data-page="flowers"]{--page-header-image:url("https://images.unsplash.com/photo-1656366631858-6d5ba6f5a58c?auto=format&fit=crop&w=1400&q=88")}
 #content[data-page="plants"]{--page-header-image:url("https://plantworldlondon.com/wp-content/uploads/2022/01/Spathiphyllum-Sweet-Lauretta-peace-lily2-800x1033.jpg")}
-#content[data-page="care"]{--page-header-image:url("https://minimalistgardener.com.au/cdn/shop/files/pruning-shears-white-8713855.jpg?v=1774127815&width=900")}
+#content[data-page="care"]{--page-header-image:url("https://images.unsplash.com/photo-1765822019705-e13a02ea9bae?auto=format&fit=crop&w=1400&q=88")}
 #content[data-page="builder"]{--page-header-image:url("https://images.unsplash.com/photo-1565382038284-b49350e28856?auto=format&fit=crop&w=1400&q=88")}
 #content[data-page="contacts"]{--page-header-image:url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1400&q=88")}
 #content[data-page="promotions"]{--page-header-image:url("https://images.unsplash.com/photo-1778216020981-006fc08363b2?auto=format&fit=crop&w=1400&q=88")}
@@ -88,3 +88,7 @@
 .builder-flower-fallback{position:absolute;inset:0;place-items:center;background:linear-gradient(140deg,#fffcf8,#f5eee6);font-size:28px}
 .builder-flower-row label{min-width:0}
 @media(max-width:650px){.builder-flower-row{grid-template-columns:46px minmax(0,1fr) 84px;gap:10px}.builder-flower-visual{width:46px;height:58px}}
+.contact-phone{display:inline-block;margin-top:8px;color:var(--accent);font-weight:700;text-decoration:none}
+.contact-phone:hover{text-decoration:underline;text-underline-offset:3px}
+.builder-validation{min-height:18px;margin:10px 0 0;color:#a64848;font-size:12px}
+.cart-info small.cart-details{line-height:1.45;overflow-wrap:anywhere}
